@@ -21,7 +21,7 @@ OpenSpot is a clone of OpenTable, an application that allows users to make reser
 
 ## 5. Review (2 days)
 * Logged in users can create, edit, and delete their own reviews.
-* Logged in users can rate a restaurant based on number of stars.
+* Logged in users can rate a restaurant using the 5-star system.
 * Logged in and out users can view reviews and ratings left by others on the restaurant page.
 
 ## 6. Bookmark a Restaurant (2 days)
