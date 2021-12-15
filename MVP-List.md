@@ -5,7 +5,7 @@ OpenSpot is a clone of OpenTable, an online restaurant-reservation application t
 ## 1. Hosting on Heroku (1 day)
 
 ## 2. Splash/Authentication (3 days)
-* Everyone can view landing page and restaurant pages, but they cannot make reservations or edit any reviews without logging in. 
+* Everyone can view landing page and restaurant pages, but only logged in users can make reservations and create/edit reviews.
 * Users can create new accounts, log into and out of their accounts, and delete their own account.
 * Users have the option to log in with a demo account and access all site functionalities.
 * On the signup page, users will be asked for basic personal information that will be saved to the database. They are allowed to make changes to their profile at any point in the future.
