@@ -55,6 +55,9 @@
 |  `id` |   | integer  |   | not null, primary key  |
 | `user_id`  |   | integer  |   |  not null, indexed, foreign key |
 | `rest_id` |   | integer  |   | not null, indexed, foreign key  |
+|   `res_time`      |    |  integer       |    |    not null    |
+|   `res_date`      |    |  date       |    |    not null    |
+|   `number of people`      |    |  integer       |    |    not null    |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
