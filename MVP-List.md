@@ -38,5 +38,5 @@ OpenSpot is a clone of OpenTable, an application that allows users to make reser
 * Users can filter reviews by hashtags
 * Users can filter reviews by date and ratings
 
-##Points for Booking
+## Points for Booking
 * Users can accumulate points by making booking and leaving reviews
