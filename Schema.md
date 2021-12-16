@@ -78,4 +78,4 @@
 * rest_id references restaurants
 * index on `[user_id, rest_id], unique: true`
 * `belongs to user`
-* `belongs to restaurant`
+* `belongs to restaurant` (but restaurants won't be able to see who has favorited them)
