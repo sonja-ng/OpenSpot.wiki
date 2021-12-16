@@ -37,6 +37,7 @@
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
 | `body`  |   | string  |   | not null |
+| `rating`  |   | integer  |   | not null |
 | `author_id`  |   | integer  |   |  not null, indexed, foreign key |
 | `rest_id` |   | integer  |   | not null, indexed, foreign key  |
 | `created_at` |   | datetime  |   | not null   |
