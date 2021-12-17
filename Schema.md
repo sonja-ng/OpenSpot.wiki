@@ -25,12 +25,15 @@
 | `name`  |   | string  |   | not null, indexed, unique  |
 | `address`  |   | string  |   |  not null |
 | `menu` |   | string  |   | not null  |
+| `owner_id` |   | integer  |   | not null, indexed, foreign key  |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
 * index on `name, unique: true`
+* index on `owner_id`
 * `has_many reviews`
 * `has_many reservations`
+* `belongs_to owner`
 
 ## `reviews`
 | column name  |   | data type |   |details  |
