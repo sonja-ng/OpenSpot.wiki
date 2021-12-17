@@ -15,10 +15,10 @@
 * `DELETE api/session` - logs out and returns to login page
 
 ### `restaurants`
-* `POST /api/user/:id/restaurants` - creates new restaurants for specific user. Nested under `user` as it belongs to a user
-* `GET /api/restaurants/:id` - restaurant page with information on menu, calendar, photos
+* `POST /api/user/:user_id/restaurants` - allows a user to create new restaurants. Nested under `user` as a restaurant belongs to a user
+* `GET /api/restaurants/:id` - restaurant page with information on menu, reviews, calendar, photos
 * `PATCH /api/restaurants/:id` - allowing restaurant owner who is current user to edit the restaurant profile
-* `GET /api/restaurants/search` - it is a custom route that shows a list of restaurants that matches with a query string
+* `GET /api/restaurants/search` - a custom route that shows a list of restaurants that matches a query string
 
 ### `reviews`
 * `POST /api/reviews` - creates new reviews for a restaurant
@@ -33,5 +33,5 @@
 * `DELETE /api/rsvps/:id` - allows users to delete an upcoming reservation from their profile
 
 ### `favorites`
-* `POST /api/restaurants/:rest_id/favorites` - "favorites" a restaurant
-* `DELETE /restaurants/:rest_id/favorites/:id` - "un-favorites" a restaurant
+* `POST /api/restaurants/:rest_id/favorites` - marks a restaurant as favorite
+* `DELETE /restaurants/:rest_id/favorites/:id` - unmarks a restaurant as favorite
