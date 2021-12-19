@@ -103,8 +103,6 @@
     session: {
         currentUserId: 20,
         fav_restaurants: [44, 15, 30]
-        upcoming_rsvp: [2, 34, 66]
-        past: 
     },
     errors: {
         login: ["Please fill out the required information"],
