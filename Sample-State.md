@@ -22,7 +22,7 @@
             },
             25: {
                 id: 25,
-                authorId: 10,
+                ownerId: 10,
                 name: "Rule of Thirds",
                 menu: "Wagyu beef truffle rice",
                 address: "20 Grand Street, Brooklyn 20301"
