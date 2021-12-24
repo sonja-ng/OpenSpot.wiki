@@ -9,6 +9,8 @@
                 email: "pkoh@food.com",
                 username: "piper_koh",
                 profileImg: "path/profile.png",
+                restIds: [2, 3] //list of restaurants owned by the user
+
             },
         },
         restaurants: {
@@ -17,7 +19,7 @@
                 ownerId: 2,
                 name: "Thirty Madison Park",
                 menu: "Wild trout, roasted brussel sprouts",
-                address: "30 Madison Park, NY 10002"
+                address: "30 Madison Park, NY 10002",
                 createdAt: "2021-12-12T15:13:50.170Z"
             },
             25: {
@@ -25,7 +27,7 @@
                 ownerId: 10,
                 name: "Rule of Thirds",
                 menu: "Wagyu beef truffle rice",
-                address: "20 Grand Street, Brooklyn 20301"
+                address: "20 Grand Street, Brooklyn 20301",
                 createdAt: "2021-04-14T10:03:01.130Z"
             },
         },
