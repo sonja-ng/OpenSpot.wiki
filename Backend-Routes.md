@@ -21,14 +21,14 @@
 * `GET /api/restaurants/search` - a custom route that shows a list of restaurants that matches a query string
 
 ### `reviews`
-* `POST /api/reviews` - creates new reviews for a restaurant
-* `GET /api/reviews/:id` - link to review that will be displayed on a restaurant's page
+* `POST /api/restaurants/:rest_id/reviews` - allows logged in users to write new reviews for a restaurant
+* `GET /api/restaurants/:rest_id/reviews` - link to list of reviews that will be displayed on a restaurant's page
 * `PATCH /api/reviews/:id` - allows users to edit past reviews they have written
 * `DELETE /api/reviews/:id` - allows users to delete past reviews they have written
 
 ### `reservations`
-* `POST /api/rsvps` - creates new reservations for a user and restaurant
-* `GET /api/rsvps:id` - include information of a reservations for a user and restaurant
+* `POST /api/restaurants/:rest_id/rsvps` - allows logged in users to create new reservations for a restaurant
+* `GET /api/rsvps/:id` - include information of a reservations for a user and restaurant
 * `PATCH /api/rsvps/:id` - allows users to edit an upcoming reservation from their profile
 * `DELETE /api/rsvps/:id` - allows users to delete an upcoming reservation from their profile
 
