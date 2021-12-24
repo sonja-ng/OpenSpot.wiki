@@ -1,5 +1,3 @@
-# Frontend Routes and Components
-
 ## Frontend Routes
 * `/login` - only available for logged-out users
 * `/signup`- only available for logged-out users
