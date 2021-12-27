@@ -25,11 +25,10 @@
 | `name`  |   | string  |   | not null |
 | `address`  |   | string  |   |  not null |
 | `menu` |   | string  |   | not null  |
-| `owner_id` |   | integer  |   | not null, indexed, foreign key  |
+| `owner_id` |   | integer  |   | not null, foreign key  |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
-* index on `owner_id`
 * `has_many reviews`
 * `has_many reservations`
 * `belongs_to owner`
@@ -40,15 +39,13 @@
 |  `id` |   | integer  |   | not null, primary key  |
 | `body`  |   | string  |   | not null |
 | `rating`  |   | integer  |   | not null |
-| `author_id`  |   | integer  |   |  not null, indexed, foreign key |
-| `rest_id` |   | integer  |   | not null, indexed, foreign key  |
+| `author_id`  |   | integer  |   |  foreign key |
+| `rest_id` |   | integer  |   | foreign key  |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
 * author_id references users
 * rest_id references restaurants
-* index on `author_id, unique: true`
-* index on `rest_id, unique: true`
 * `belongs to user`
 * `belongs to restaurant`
 
@@ -56,8 +53,8 @@
 | column name  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
-| `user_id`  |   | integer  |   |  not null, indexed, foreign key |
-| `rest_id` |   | integer  |   | not null, indexed, foreign key  |
+| `user_id`  |   | integer  |   |  foreign key |
+| `rest_id` |   | integer  |   |  foreign key  |
 |   `res_time`      |    |  integer       |    |    not null    |
 |   `res_date`      |    |  date       |    |    not null    |
 |   `number of people`      |    |  integer       |    |    not null    |
@@ -66,8 +63,6 @@
 
 * user_id references users
 * rest_id references restaurants
-* index on `user_id, unique: true`
-* index on `rest_id, unique: true`
 * `belongs to user`
 * `belongs to restaurant`
 
@@ -75,8 +70,8 @@
 | column name  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
-| `user_id`  |   | integer  |   |  not null, indexed, foreign key |
-| `rest_id` |   | integer  |   | not null, indexed, foreign key  |
+| `user_id`  |   | integer  |   |  indexed, foreign key |
+| `rest_id` |   | integer  |   | indexed, foreign key  |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
