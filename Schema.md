@@ -39,8 +39,8 @@
 |  `id` |   | integer  |   | not null, primary key  |
 | `body`  |   | string  |   | not null |
 | `rating`  |   | integer  |   | not null |
-| `author_id`  |   | integer  |   |  foreign key |
-| `rest_id` |   | integer  |   | foreign key  |
+| `author_id`  |   | integer  |   |  not null, foreign key |
+| `rest_id` |   | integer  |   |  not null, foreign key  |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
@@ -53,8 +53,8 @@
 | column name  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
-| `user_id`  |   | integer  |   |  foreign key |
-| `rest_id` |   | integer  |   |  foreign key  |
+| `user_id`  |   | integer  |   |  not null, foreign key |
+| `rest_id` |   | integer  |   |  not null, foreign key  |
 |   `res_time`      |    |  integer       |    |    not null    |
 |   `res_date`      |    |  date       |    |    not null    |
 |   `number of people`      |    |  integer       |    |    not null    |
@@ -70,8 +70,8 @@
 | column name  |   | data type |   |details  |
 |--------------|---|-----------|---|---------|
 |  `id` |   | integer  |   | not null, primary key  |
-| `user_id`  |   | integer  |   |  indexed, foreign key |
-| `rest_id` |   | integer  |   | indexed, foreign key  |
+| `user_id`  |   | integer  |   |  not null, indexed, foreign key |
+| `rest_id` |   | integer  |   |  not null, indexed, foreign key  |
 | `created_at` |   | datetime  |   | not null   |
 | `updated_at` |   | datetime  |   | not null   |
 
