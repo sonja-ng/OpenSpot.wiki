@@ -8,7 +8,6 @@
                 id: 1,
                 email: "pkoh@food.com",
                 username: "piper_koh",
-                profileImg: "path/profile.png",
                 restIds: [2, 3] //list of restaurants owned by the user
 
             },
