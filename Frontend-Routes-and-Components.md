@@ -1,9 +1,12 @@
 ## Frontend Routes
-* `/login` - only available for logged-out users
-* `/signup`- only available for logged-out users
+### Only for Logged-out Users
+* `/login` - 
+* `/signup`- 
 * `/index` - homepage
+
+### Only for Logged-in Users
 * `/users/:userId` - user profile (renders profile form, reservation component, review component, favorite_restaurants component)
-* `/rests/new` - create new restaurant 
+* `/rests/new` - create new restaurant
 * `/rests/:restId` - restaurant profile (renders profile form, reservation calendar component, reviews_index component)
 * `/rests/:restId/edit` - update restaurant profile (only if current user's id is same as owner_id)
 * `/reviews/new` - write new review (only for logged in users)
