@@ -8,7 +8,7 @@
                 id: 1,
                 email: "pkoh@food.com",
                 username: "piper_koh",
-                restIds: [2, 3] //list of restaurants owned by the user,
+                restIds: [2, 3], //list of restaurants owned by the user
                 reviews: [1, 2, 3],
                 rsvps: [3, 4, 6]
 
