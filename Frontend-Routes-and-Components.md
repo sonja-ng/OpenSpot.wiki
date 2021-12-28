@@ -18,7 +18,7 @@
      *  `Signup Form`
   * `/index`
      * `SearchBar`
-     * `RestaurantsHighlights1`  (On OpenTable's homepage, it has different restaurants listed under different themes, like 'New Years Dinner' 'Pickup and Delivery', etc. so I am rendering each row as a component
+     * `RestaurantsHighlights1`  (On OpenTable's homepage, it has rows of restaurants listed under different themes, like 'New Years Dinner', 'Pickup and Delivery', etc. so I am rendering each theme as a component
      * `RestaurantsHighlights2`
      * `RestaurantsHighlights3`
   * `/users/:userId`
