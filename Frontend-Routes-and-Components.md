@@ -1,8 +1,11 @@
 ## Frontend Routes
-### Only for Logged-out Users
-* `/login` - 
-* `/signup`- 
+
+### For everyone
 * `/index` - homepage
+
+### Only for Logged-out Users
+* `/login` 
+* `/signup`
 
 ### Only for Logged-in Users
 * `/users/:userId` - user profile (renders profile form, reservation component, review component, favorite_restaurants component)
