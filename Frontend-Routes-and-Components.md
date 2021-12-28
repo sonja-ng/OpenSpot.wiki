@@ -5,20 +5,22 @@
 * `/users/:userId` - user profile (renders profile form, reservation component, review component, favorite_restaurants component)
 * `/rests/new` - create new restaurant 
 * `/rests/:restId` - restaurant profile (renders profile form, reservation calendar component, reviews_index component)
-* `/rests/:restId/edit` - update restaurant profile
-* `/reviews/new` - write new review
-* `/reviews/:reviewId/edit` - edit review (only available for current user whose id matches author_id)
+* `/rests/:restId/edit` - update restaurant profile (only if current user's id is same as owner_id)
+* `/reviews/new` - write new review (only for logged in users)
+* `/reviews/:reviewId/edit` - edit review (only if current user's id is same as author_id)
 * `/rsvps/:rsvpId` - show page for a single reservation, ideally should be viewable in the user profile so it doesn't need its own page
 * `/rsvps/:rsvpId/edit` - update reservation, only available in the current user (with correct user_id)'s profile 
 
 ## Components
   * `/login`
-     * `Form`
+     * `Login Form`
   * `/signup`
-     *  `Form`
+     *  `Signup Form`
   * `/index`
      * `SearchBar`
-     * `RestaurantsIndex`
+     * `RestaurantsHighlights1`  (On OpenTable's homepage, it has different restaurants listed under different themes, like 'New Years Dinner' 'Pickup and Delivery', etc. so I am rendering each row as a component
+     * `RestaurantsHighlights2`
+     * `RestaurantsHighlights3`
   * `/users/:userId`
      * `Form`
      * `RsvpsIndex`
@@ -32,11 +34,11 @@
   * `/rests/new`
      * `RestForm`
   * `/rests/:restId`
-     * `Banner` //Img banner
-     * `RestDetails`
+     * `Header` //this includes the image banner
+     * `MenuDetails`
      * `Map`
      * `Calendar`
-     * `DeliveryTakeout`
+     * `RightSideBar`
      * `ReviewsIndex`
         * `ReviewIndexItem`
   * `/rests/:restId/edit`
@@ -49,6 +51,3 @@
     * `RsvpForm`
   * `/rsvps/:rsvpId/edit`
     * `RsvpForm`
-
-
-
