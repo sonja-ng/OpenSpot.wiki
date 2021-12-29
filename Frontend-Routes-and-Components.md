@@ -43,8 +43,7 @@
      * `Header` //this includes the image banner
      * `MenuDetails`
      * `Map`
-     * `Calendar`
-     * `RightSideBar`
+     * `Rsvp`
      * `ReviewsIndex`
         * `ReviewIndexItem`
   * `/rests/:restId/edit`
