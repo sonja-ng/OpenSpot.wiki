@@ -1,6 +1,6 @@
 ## Welcome to the OpenSpot wiki!
 
-[OpenSpot Live Demo](https://github.com/sonja-ng/OpenSpot/wiki/Schema)
+[OpenSpot Live Demo](http://openspot-aa.herokuapp.com/)
 
 # Design Documents
 * [MVP List](https://github.com/sonja-ng/OpenSpot/wiki/MVP-List)
